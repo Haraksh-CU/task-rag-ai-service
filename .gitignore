@@ -1,0 +1,46 @@
+# ------------------------------------------------------------------
+# Maven / Java build artefacts
+# ------------------------------------------------------------------
+target/
+*.jar
+*.war
+*.ear
+pom.xml.versionsBackup
+*.log
+
+# ------------------------------------------------------------------
+# IDE / Editor files
+# ------------------------------------------------------------------
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# NetBeans
+nbproject/
+build/
+dist/
+
+# ------------------------------------------------------------------
+# OS / temporary files
+# ------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*~
+
+# ------------------------------------------------------------------
+# Dependency directories (if you ever use maven wrapper or local repo)
+# ------------------------------------------------------------------
+.mvn/
+mvnw
+mvnw.cmd
+
+# ------------------------------------------------------------------
+# Application-specific (optional – keep if you generate any)
+# ------------------------------------------------------------------
+src/main/resources/application-local.yml
+src/main/resources/application-dev.yml
+src/main/resources/application-prod.yml
